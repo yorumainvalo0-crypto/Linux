@@ -11,7 +11,9 @@ nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
 google/gemma-4-26b-a4b-it:free
 nvidia/nemotron-3.5-super-vl:free
 liquid/lfm-3-1.7b:free
-particle-ai/particle-1:free
 ~recursive/flint-latest:free
 recursive/flint-v1.1:free
 scaledown/toolcall:free
+meta/muse-ember-1.1:free
+~z-ai/glm-latest:free
+z-ai/glm-5.3:free
